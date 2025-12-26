@@ -1,5 +1,5 @@
 {
-  "name": "chrome-devtools-mcp",
+  "name": "@iflow-mcp/chrome-devtools-mcp",
   "version": "0.12.1",
   "description": "MCP server for Chrome DevTools",
   "type": "module",
